@@ -1,1 +1,1 @@
-Detecting road and lanes using YOLO11n segmentation model.
+Detecting road and lanes using YOLOv11n segmentation model.
